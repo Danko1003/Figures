@@ -24,7 +24,7 @@ public class Square
         xPosition = 310;
         yPosition = 120;
         color = "red";
-        isVisible = false;
+        isVisible = true;
     }
 
     /**
@@ -42,7 +42,7 @@ public class Square
     public void makeInvisible()
     {
         erase();
-        isVisible = false;
+        isVisible = true;
     }
     
     /**
